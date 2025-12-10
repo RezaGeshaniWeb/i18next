@@ -1,16 +1,21 @@
-# React + Vite
+# i18next
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[Online Demo](https://i18next-five.vercel.app/)
+         
+- Developed by Reza Geshani                  
 
-Currently, two official plugins are available:
+- Created - 2025-12-10
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Technologies Used - React , i18next
 
-## React Compiler
+- Role - Frontend
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- How to reach me : with my [instagram](https://www.instagram.com/rezageshani_web) and [linkedin](http://www.linkedin.com/in/reza-geshani-web)
+  
+<img width="2560" height="1285" alt="Screenshot (118)" src="https://github.com/user-attachments/assets/76015dc1-9659-4bb0-9b64-1029339258a3" />
 
-## Expanding the ESLint configuration
+<img width="2560" height="1283" alt="Screenshot (119)" src="https://github.com/user-attachments/assets/1f8baa54-09bd-428f-8455-3957013d4f95" />
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+<img width="2560" height="1273" alt="Screenshot (120)" src="https://github.com/user-attachments/assets/587a323c-815e-4029-8279-13ad03af819a" />
+
+<img width="2560" height="1281" alt="Screenshot (121)" src="https://github.com/user-attachments/assets/4d61bda5-8623-4735-af4e-473b3575180d" />
